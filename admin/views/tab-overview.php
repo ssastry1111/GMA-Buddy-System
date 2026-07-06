@@ -33,14 +33,16 @@ if ( $notice === 'buddy_removed' ) : ?>
 <!-- ── Stat cards ─────────────────────────────────────────────────────── -->
 <?php
 // Build card destination URLs for both contexts:
-// - WP admin panel:           page=gma-buddies&tab=... on admin_url
+// - WP admin panel: page=gma-buddies&tab=... on admin_url
 // - Front-end shortcode panel: gma_panel_tab=... on $panel_url
 if ( isset( $panel_url ) ) {
+    // Front-end panel context
     $card_url_buddies  = add_query_arg( 'gma_panel_tab', 'buddies', $panel_url );
-    $card_url_matches  = add_query_arg( [ 'gma_panel_tab' => 'matches', 'active_only'    => '1'                ], $panel_url );
+    $card_url_matches  = add_query_arg( [ 'gma_panel_tab' => 'matches', 'active_only'    => '1' ], $panel_url );
     $card_url_pending  = add_query_arg( [ 'gma_panel_tab' => 'newbies', 'status_filter' => 'pending'           ], $panel_url );
     $card_url_awaiting = add_query_arg( [ 'gma_panel_tab' => 'newbies', 'status_filter' => 'awaiting_response' ], $panel_url );
 } else {
+    // WP admin context
     $admin_base        = admin_url( 'admin.php' );
     $card_url_buddies  = add_query_arg( [ 'page' => 'gma-buddies', 'tab' => 'buddies' ], $admin_base );
     $card_url_matches  = add_query_arg( [ 'page' => 'gma-buddies', 'tab' => 'matches', 'active_only'    => '1'                ], $admin_base );
