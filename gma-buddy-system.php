@@ -3,7 +3,7 @@
  * Plugin Name: GMA Buddy System
  * Plugin URI:  https://globalmentoringacademy.com
  * Description: Connects new arrivals (newbies) with experienced community members (buddies) in their destination city.
- * Version:     2.4.25
+ * Version:     2.4.26
  * Author:      Global Mentoring Academy
  * Text Domain: gma-buddy
  * License:     GPL-2.0+
@@ -11,7 +11,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'GMA_BUDDY_VERSION',  '2.4.25' );
+define( 'GMA_BUDDY_VERSION',  '2.4.26' );
 define( 'GMA_BUDDY_DIR',      plugin_dir_path( __FILE__ ) );
 define( 'GMA_BUDDY_URL',      plugin_dir_url( __FILE__ ) );
 define( 'GMA_BUDDY_BASENAME', plugin_basename( __FILE__ ) );

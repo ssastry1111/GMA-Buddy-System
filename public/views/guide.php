@@ -45,7 +45,7 @@ $stop_url    = get_permalink( get_option( 'gma_page_stop' ) );
     <tbody>
         <tr>
             <td><strong>Newbie</strong></td>
-            <td>A GMA member who has recently joined a university abroad or migrated, or is about to do so, and would like help settling in.</td>
+            <td>A GMA member who has recently joined a university abroad or moved to a new country, or is about to do so, and would like help settling in.</td>
         </tr>
         <tr>
             <td><strong>Buddy</strong></td>

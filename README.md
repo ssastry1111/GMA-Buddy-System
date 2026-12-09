@@ -147,6 +147,7 @@ A WP-Cron daily job (`gma_buddy_daily_cron`) handles token expiry cleanup and sc
 | Version | Changes |
 |---|---|
 | v2.4.25 | Clickable stat tiles — link to correct filtered tab in both WP admin and front-end panel contexts; "View →" hover cue added; Settings Save button fix carried forward |
+| v2.4.26 | Buddy guide wording: "or migrated" → "or moved to a new country" (site no longer uses "migration") |
 | v2.4.24 | Settings Save button fix — nested `<form>` tags prevented saving; orphaned `<tr>` fixed; "Settings saved" confirmation notice added; separate forms for Test Emails, Archive, Debug Package |
 | v2.4.23 | Previous stable release |
 
